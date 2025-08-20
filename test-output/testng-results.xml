@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-11T11:25:03 IST" name="Suite" finished-at="2025-07-11T11:25:14 IST" duration-ms="11185">
+    <groups>
+    </groups>
+    <test started-at="2025-07-11T11:25:03 IST" name="Test" finished-at="2025-07-11T11:25:14 IST" duration-ms="11185">
+      <class name="listeners.test1">
+        <test-method is-config="true" signature="setup()[pri:0, instance:listeners.test1@3212a8d7]" started-at="2025-07-11T11:25:03 IST" name="setup" finished-at="2025-07-11T11:25:14 IST" duration-ms="10978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Testlogo()[pri:1, instance:listeners.test1@3212a8d7]" started-at="2025-07-11T11:25:14 IST" name="Testlogo" finished-at="2025-07-11T11:25:14 IST" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Testlogo -->
+        <test-method signature="testappurl()[pri:2, instance:listeners.test1@3212a8d7]" started-at="2025-07-11T11:25:14 IST" name="testappurl" finished-at="2025-07-11T11:25:14 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testappurl -->
+        <test-method signature="hmepage_title()[pri:3, instance:listeners.test1@3212a8d7]" started-at="2025-07-11T11:25:14 IST" name="hmepage_title" finished-at="2025-07-11T11:25:14 IST" depends-on-methods="listeners.test1.testappurl" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hmepage_title -->
+      </class> <!-- listeners.test1 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
